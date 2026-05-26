@@ -41,7 +41,7 @@
 # Nếu nhập sai:
 #   -> Báo lỗi và yêu cầu nhập lại
 
-# 2. TRIỂN KHAI SOURCE CODE
+# 4. TRIỂN KHAI SOURCE CODE
 video_description = ""
 hashtags = []
 while True:
